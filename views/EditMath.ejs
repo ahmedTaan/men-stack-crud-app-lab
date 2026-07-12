@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar-BH">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Mathematition</title>
+</head>
+<body>
+    <%- include("./partials/navbar") %>
+<form method="post" action="/math/edit/<%= maths.id %>">
+    <label>Name:</label>
+    <input name="name" id="name" type="text" value="<%=maths.name%>">
+
+    <label>Nick-name</label>
+    <input name="nickName" type="text" value="<%=maths.nickName%>">
+
+    <label>Field</label>
+     <select name="fields">
+        <option <%if(maths.fields === "Algebra"){ %> selected <% } %> value="Algebra">Algebra</option>
+        <option <%if(maths.fields === "Anlysis"){ %> selected <% } %> value="Anlysis">Anlysis</option>
+        <option <%if(maths.fields === "Cryptography"){ %> selected <% } %> value="Cryptography">Cryptography</option>
+        <option <%if(maths.fields === "Combinatorx"){ %> selected <% } %> value="Combinatorx">Combinatorx</option>
+        <option <%if(maths.fields === "Geometry"){ %> selected <% } %> value="Geometry">Geometry</option>
+        <option <%if(maths.fields === "Number Theory"){ %> selected <% } %> value="Number Theory">Number Theory</option>
+        <option <%if(maths.fields === "Number Theory"){ %> selected <% } %> value="Discrete Mathematics">Discrete Mathematics</option>
+        <option <%if(maths.fields === "Probability"){ %> selected <% } %> value="Probability">Probability</option>
+        <option <%if(maths.fields === "Else"){ %> selected <% } %> value="Else">Else</option>
+    </select> 
+
+    <label>Most Populer Work</label>
+    <input name="mostPopulerWork" type="text" value="<%=maths.mostPopulerWork%>">
+
+    <label>Birth</label>
+    <input name="birth" type="number" value="<%=maths.birth%>">
+
+    <label>Death</label>
+    <input name="death" type="number" value="<%=maths.death%>">
+
+    <button type="reset">reset</button>
+    <button type="submit">submit</button>
+</form>   
+
+</body>
+</html>

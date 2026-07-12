@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar-BH">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Mathematition</title>
+</head>
+<body>
+    <%- include("./partials/navbar") %>
+<form method="post" action="/add">
+    <label>Name:</label>
+    <input name="name" id="name" type="text">
+
+    <label>Nick-name</label>
+    <input name="nickName" type="text">
+
+    <label>Field</label>
+     <select name="fields">
+        <option value="Algebra">Algebra</option>
+        <option value="Anlysis">Anlysis</option>
+        <option value="Cryptography">Cryptography</option>
+        <option value="Combinatorx">Combinatorx</option>
+        <option value="Geometry">Geometry</option>
+        <option value="Number Theory">Number Theory</option>
+        <option value="Discrete Mathematics">Discrete Mathematics</option>
+        <option value="Probability">Probability</option>
+        <option value="Else">Else</option>
+    </select> 
+
+    <label>Most Populer Works</label>
+    <input name="mostPopulerWork" type="text">
+
+    <label>Birth</label>
+    <input name="birth" type="number">
+
+    <label>Death</label>
+    <input name="death" type="number">
+
+    <button type="reset">reset</button>
+    <button type="submit">submit</button>
+</form>   
+
+</body>
+</html>

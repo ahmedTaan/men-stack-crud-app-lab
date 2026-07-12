@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematition List</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+        <%- include("./partials/navbar") %>
+    <h1>Mathematics List</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Nick-name</th>
+                <th>Field</th>
+                <th>Birth</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% allMath.forEach((mathemation)=>{ %>
+                <tr>
+                    <td>
+                        <%=mathemation.nickName%>
+                    </td>
+                    <td>
+                        <%=mathemation.fields%>
+                    </td>
+                    <td>
+                        <%=mathemation.birth%>
+                    </td>
+                    <td><a href="/math/list/<%=mathemation.id%>">All Details</a></td>
+                    <td><a href="/math/edit/<%=mathemation.id%>">Edit</a></td>
+                    <td><a href="/math/delete/<%=mathemation.id%>">Delete</a></td>
+                </tr>
+                <% }) %>
+        </tbody>
+    </table>
+
+</body>
+
+</html>
